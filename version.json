@@ -1,6 +1,7 @@
 {
-  "build": "6006",
+  "build": "6007",
   "changelog": [
+    "6.2.0.3 (Build 6007): THE VPN APP IS GONE, AND FULLSCREEN IS IN. The Black VPN app has been removed from Blackout OS completely - no icon, no app, gone (it never really worked, and Wyatt called it: we don't need it). NEW: Blackout OS now goes fullscreen by itself when you log in. Don't want fullscreen? Right-click the desktop (or two-finger click the trackpad) and pick Exit Fullscreen from the little menu - and the same menu lets you back in with Enter Fullscreen. Your apps, games, saves and settings are all untouched.",
     "6.0.2 (Build 6006): BLACK ISLE GETS ITS REAL NAME. Open the Isle and it is Black Isle all the way through now - the title screen, the menus and the HUD all wear the black and silver scheme, the gems are black gems, and the game's currency is called Black Rubies everywhere (mining, quests, trading, and Pay the Buy: 'Buy 50 Black Rubies'). Your island, coins and gems carry over exactly as they were. Also in this update: the Isle gem-buy fix from 6.0.1 - buying Black Rubies on an island saved before Isle 1.1 could take your Black Coins without crediting the gems; that is fixed and old saves heal themselves.",
     "6.0.0 (Build 6004): SAVE FIXES + A NEW UPDATE HOME. Black Isle saves now actually save - your island, coins and gems are still there when you come back (before, the game could not reach its own save file in a real browser, so every visit started over). Every game's save slots were checked one by one and verified. Also fixed: the lock screen could secretly sit over the desktop after login and swallow clicks, which made buttons and settings look dead - that can't happen anymore, and the tour no longer comes back after you've skipped it. And Blackout OS now gets its updates from its own new update home, the blackout-os-updater repository. Everything from the Blackout rename in build 6002 is in here too.",
     "6.0.0 (Build 6002): RUBYOS IS NOW BLACKOUT OS - same OS, new name and a whole new look. Everything is black and gray now, every app got its new Black name (Black Notes, Black AI, Black Mail and the rest), and the official Blackout OS logo is on the boot screen and the update-issue screen. All your stuff carries over exactly as it was - your notes, saves, balance and settings are untouched (your balance now shows as Black Coins). Black Browser shows websites in their dark theme automatically, updates now come as ZIP files in Settings > App Update, and the terminal is now the Blackout OS Terminal ('sudo give root blackoutos-' for root).",
@@ -12,6 +13,6 @@
     "5.9.33: Ruby Clicker gains 'Pay Pay the Buy' - trade Rubies for Ruby Points 1-for-1, from 10 up to a million. Gold is now a developer-only color; everyone gets new Silver and Bronze instead.",
     "5.9.33: Bug fixes: Ruby AI now works when RubyOS is opened straight from the downloaded file, pressing Enter sends her messages again, and a window bug that could close an app you had just reopened is fixed."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/Saturn1880/blackout-os-updater/main/BlackoutOS-v6.0.2.html",
-  "version": "6.0.2"
+  "downloadUrl": "https://raw.githubusercontent.com/Saturn1880/blackout-os-updater/main/BlackoutOS-v6.2.0.3.html",
+  "version": "6.2.0.3"
 }
