@@ -1,6 +1,7 @@
 {
-  "build": "6008",
+  "build": "6009",
   "changelog": [
+    "6.2.0.5 (Build 6009): INSTALL-READY. Blackout OS can now be installed like a real app when it is opened from a hosted page - Chrome will offer Install, and an Install Blackout OS button appears in Settings when your browser supports it. The downloaded-file copy you are using now works exactly as before (install is a hosted-page bonus - browsers do not allow installs from files). Under the hood this also cleared out a leftover install tag from the Ruby OS days, so hosted copies now introduce themselves as Blackout OS.",
     "6.2.0.4 (Build 6008): BACKGROUNDS ARE YOURS NOW. Right-click the desktop (or two-finger click the trackpad) and pick Background - a gallery opens with the built-in wallpapers (Black Glow, Ocean, Sunset, Forest, Royal Purple, Bronze Rush, Aurora, Black Flow), the Default Swirl, and a 'Choose image from files' option to set ANY picture of your own as your desktop background. Whatever you pick sticks after restarts. This also fixes the old Settings wallpaper upload, which could clear your background instead of setting it.",
     "6.2.0.3 (Build 6007): THE VPN APP IS GONE, AND FULLSCREEN IS IN. The Black VPN app has been removed from Blackout OS completely - no icon, no app, gone (it never really worked, and Wyatt called it: we don't need it). NEW: Blackout OS now goes fullscreen by itself when you log in. Don't want fullscreen? Right-click the desktop (or two-finger click the trackpad) and pick Exit Fullscreen from the little menu - and the same menu lets you back in with Enter Fullscreen. Your apps, games, saves and settings are all untouched.",
     "6.0.2 (Build 6006): BLACK ISLE GETS ITS REAL NAME. Open the Isle and it is Black Isle all the way through now - the title screen, the menus and the HUD all wear the black and silver scheme, the gems are black gems, and the game's currency is called Black Rubies everywhere (mining, quests, trading, and Pay the Buy: 'Buy 50 Black Rubies'). Your island, coins and gems carry over exactly as they were. Also in this update: the Isle gem-buy fix from 6.0.1 - buying Black Rubies on an island saved before Isle 1.1 could take your Black Coins without crediting the gems; that is fixed and old saves heal themselves.",
@@ -14,6 +15,6 @@
     "5.9.33: Ruby Clicker gains 'Pay Pay the Buy' - trade Rubies for Ruby Points 1-for-1, from 10 up to a million. Gold is now a developer-only color; everyone gets new Silver and Bronze instead.",
     "5.9.33: Bug fixes: Ruby AI now works when RubyOS is opened straight from the downloaded file, pressing Enter sends her messages again, and a window bug that could close an app you had just reopened is fixed."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/Saturn1880/blackout-os-updater/main/BlackoutOS-v6.2.0.4.html",
-  "version": "6.2.0.4"
+  "downloadUrl": "https://raw.githubusercontent.com/Saturn1880/blackout-os-updater/main/BlackoutOS-v6.2.0.5.html",
+  "version": "6.2.0.5"
 }

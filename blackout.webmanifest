@@ -1,0 +1,25 @@
+{
+  "background_color": "#0B0B0D",
+  "description": "Blackout OS - the whole OS in one file, installable when hosted on the web.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any maskable",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any maskable",
+      "sizes": "512x512",
+      "src": "icon-512.png",
+      "type": "image/png"
+    }
+  ],
+  "name": "Blackout OS",
+  "orientation": "any",
+  "scope": ".",
+  "short_name": "Blackout OS",
+  "start_url": "BlackoutOS-v6.2.0.5.html",
+  "theme_color": "#0B0B0D"
+}
