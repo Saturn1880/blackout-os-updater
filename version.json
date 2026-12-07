@@ -1,6 +1,7 @@
 {
-  "build": "6009",
+  "build": "6010",
   "changelog": [
+    "6.2.0.6 (Build 6010): CHESS GETS A RATING. Chess Black now has a real Elo rating - you start at 1200, it climbs when you win and drops when you lose, and it is saved on your device along with your win/draw/loss record. The bot gets harder AUTOMATICALLY as your rating climbs: cross 1000, 1400 and 1800 to face stronger bots, all the way up to Impossible - and beating a stronger bot earns you more points. Prefer to pick yourself? Tap any difficulty button to switch Auto off, and tap Auto Elo in the Chess window to switch it back on.",
     "6.2.0.5 (Build 6009): INSTALL-READY. Blackout OS can now be installed like a real app when it is opened from a hosted page - Chrome will offer Install, and an Install Blackout OS button appears in Settings when your browser supports it. The downloaded-file copy you are using now works exactly as before (install is a hosted-page bonus - browsers do not allow installs from files). Under the hood this also cleared out a leftover install tag from the Ruby OS days, so hosted copies now introduce themselves as Blackout OS.",
     "6.2.0.4 (Build 6008): BACKGROUNDS ARE YOURS NOW. Right-click the desktop (or two-finger click the trackpad) and pick Background - a gallery opens with the built-in wallpapers (Black Glow, Ocean, Sunset, Forest, Royal Purple, Bronze Rush, Aurora, Black Flow), the Default Swirl, and a 'Choose image from files' option to set ANY picture of your own as your desktop background. Whatever you pick sticks after restarts. This also fixes the old Settings wallpaper upload, which could clear your background instead of setting it.",
     "6.2.0.3 (Build 6007): THE VPN APP IS GONE, AND FULLSCREEN IS IN. The Black VPN app has been removed from Blackout OS completely - no icon, no app, gone (it never really worked, and Wyatt called it: we don't need it). NEW: Blackout OS now goes fullscreen by itself when you log in. Don't want fullscreen? Right-click the desktop (or two-finger click the trackpad) and pick Exit Fullscreen from the little menu - and the same menu lets you back in with Enter Fullscreen. Your apps, games, saves and settings are all untouched.",
@@ -15,6 +16,6 @@
     "5.9.33: Ruby Clicker gains 'Pay Pay the Buy' - trade Rubies for Ruby Points 1-for-1, from 10 up to a million. Gold is now a developer-only color; everyone gets new Silver and Bronze instead.",
     "5.9.33: Bug fixes: Ruby AI now works when RubyOS is opened straight from the downloaded file, pressing Enter sends her messages again, and a window bug that could close an app you had just reopened is fixed."
   ],
-  "downloadUrl": "https://raw.githubusercontent.com/Saturn1880/blackout-os-updater/main/BlackoutOS-v6.2.0.5.html",
-  "version": "6.2.0.5"
+  "downloadUrl": "https://raw.githubusercontent.com/Saturn1880/blackout-os-updater/main/BlackoutOS-v6.2.0.6.html",
+  "version": "6.2.0.6"
 }

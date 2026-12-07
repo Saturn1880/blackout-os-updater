@@ -2,10 +2,10 @@
 /* Blackout OS - simple cache-first service worker (build 6009).
    Only ever registered when the OS is served over http(s); from a
    downloaded file the install hooks stay inert and this never loads. */
-const CACHE = "blackout-os-v6009";
+const CACHE = "blackout-os-v6010";
 const ASSETS = [
   "./",
-  "BlackoutOS-v6.2.0.5.html",
+  "BlackoutOS-v6.2.0.6.html",
   "blackout.webmanifest",
   "icon-192.png",
   "icon-512.png"
