@@ -1,6 +1,6 @@
 {
-  "version": "1.8",
-  "versionCode": 9,
-  "apkUrl": "https://drive.google.com/uc?export=download&id=1Wha7hz_9lbEJPkRYTbYgmBAvudHYGebU",
-  "changelog": "Blackout Browser 1.8: Blackout Link extension linking Blackout OS, Blackout Files, Drive, OneDrive, and future AI apps. Files section for Google Drive and OneDrive. Downloads handling. Sign in with Google (sign in once, stays signed in). Sleek Tabs UI, Settings UI, tab groups, bookmarks, no emojis."
+  "version": "1.9",
+  "versionCode": 10,
+  "apkUrl": "https://drive.google.com/uc?export=download&id=1CRh90bsbR1dMJPvKm67eT-egtpjbsgGR",
+  "changelog": "Blackout Browser 1.9: Blackout AI button in the dropdown menu and Blackout Link, opening the Blackout AI app powered by DeepSeek. Files, Downloads, Google sign-in, sleek Tabs UI, Settings UI, tab groups, bookmarks, no emojis."
 }
