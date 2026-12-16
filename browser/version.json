@@ -1,0 +1,6 @@
+{
+  "version": "1.7",
+  "versionCode": 8,
+  "apkUrl": "https://drive.google.com/uc?export=download&id=1qM4YQ28M48GtahlvZVGS6X2maeE2s1uu",
+  "changelog": "Blackout Browser 1.7: sleek Tabs UI showing every open tab with a preview of what is in it, full Settings UI with switches, dropdown menu with icons, tab groups, bookmarks, built-in extensions, Google search, Blackout OS branding. No emojis. Updates now served from the blackout-os-updater repo."
+}

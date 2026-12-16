@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackout Browser Updates</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+  body { background: #0b0b0d; color: #e8e8ea; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; }
+  h1 { font-size: 32px; letter-spacing: 1px; }
+  h1 span { color: #c9c9cf; }
+  p { color: #9a9aa2; margin: 10px 0; max-width: 560px; line-height: 1.5; }
+  #version { background: #17171a; border: 1px solid #26262b; border-radius: 16px; padding: 20px 28px; margin-top: 18px; }
+  #version b { font-size: 22px; }
+  a { color: #c9c9cf; }
+</style>
+</head>
+<body>
+  <h1>BLACKOUT <span>BROWSER</span></h1>
+  <p>Blackout OS branding &middot; Chromium engine &middot; Google search &middot;
+     tabs, tab groups, bookmarks, settings, and extensions.</p>
+  <div id="version">Checking latest version&hellip;</div>
+  <p style="margin-top:18px">In the app, tap <b>Blackout Browser Updates</b> to check
+     for a new version. If one is available, tap <b>Update</b> and it downloads
+     and installs &mdash; your bookmarks, groups, and settings stay saved.</p>
+<script>
+fetch('version.json').then(r => r.json()).then(v => {
+  document.getElementById('version').innerHTML =
+    'Latest version<br><b>' + v.version + '</b><p>' + v.changelog + '</p>' +
+    '<p><a href="' + v.apkUrl + '">Download Blackout Browser ' + v.version + ' (Android APK)</a></p>';
+}).catch(() => {
+  document.getElementById('version').textContent = 'Latest version info unavailable right now.';
+});
+</script>
+</body>
+</html>
