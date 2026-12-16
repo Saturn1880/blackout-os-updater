@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "versionCode": 8,
-  "apkUrl": "https://drive.google.com/uc?export=download&id=1qM4YQ28M48GtahlvZVGS6X2maeE2s1uu",
-  "changelog": "Blackout Browser 1.7: sleek Tabs UI showing every open tab with a preview of what is in it, full Settings UI with switches, dropdown menu with icons, tab groups, bookmarks, built-in extensions, Google search, Blackout OS branding. No emojis. Updates now served from the blackout-os-updater repo."
+  "version": "1.8",
+  "versionCode": 9,
+  "apkUrl": "https://drive.google.com/uc?export=download&id=1Wha7hz_9lbEJPkRYTbYgmBAvudHYGebU",
+  "changelog": "Blackout Browser 1.8: Blackout Link extension linking Blackout OS, Blackout Files, Drive, OneDrive, and future AI apps. Files section for Google Drive and OneDrive. Downloads handling. Sign in with Google (sign in once, stays signed in). Sleek Tabs UI, Settings UI, tab groups, bookmarks, no emojis."
 }
