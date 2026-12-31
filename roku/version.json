@@ -1,0 +1,9 @@
+{
+ "app": "Blackout TV for Roku",
+ "hubVersion": "15.0",
+ "softwarePackVersion": 2,
+ "appVersion": "1.18",
+ "knowledgeVersion": 4,
+ "knowledgeUrl": "https://raw.githubusercontent.com/Saturn1880/blackout-os-updater/main/roku/knowledge.json",
+ "notes": "Blackout TV software pack v2: downloads from GitHub, saves on the TV, applies when Blackout TV opens again. Brand-new code still needs the zip re-uploaded on the Roku developer page; a sideloaded channel cannot replace its own code."
+}
