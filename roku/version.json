@@ -1,9 +1,9 @@
 {
  "app": "Blackout TV for Roku",
- "hubVersion": "15.0",
- "softwarePackVersion": 2,
+ "hubVersion": "16.0",
+ "softwarePackVersion": 3,
  "appVersion": "1.18",
  "knowledgeVersion": 4,
  "knowledgeUrl": "https://raw.githubusercontent.com/Saturn1880/blackout-os-updater/main/roku/knowledge.json",
- "notes": "Blackout TV software pack v2: downloads from GitHub, saves on the TV, applies when Blackout TV opens again. Brand-new code still needs the zip re-uploaded on the Roku developer page; a sideloaded channel cannot replace its own code."
+ "notes": "Blackout TV software pack v3: downloads from GitHub, saves on the TV, applies when Blackout TV opens again. Hub v16 fixes the secret fireworks combo so it works starting from the screensaver; that code fix still needs the v16 zip re-uploaded on the Roku developer page, a sideloaded channel cannot replace its own code."
 }
